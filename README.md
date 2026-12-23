@@ -1,2 +1,2 @@
 # linlin
-https://lindos.github.io/zambak/
+https://offfya.github.io/zambak/
